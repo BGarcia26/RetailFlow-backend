@@ -12,7 +12,7 @@ Ejemplo: [`/api/turnos`](https://retailflow-api-7kxw.onrender.com/api/turnos) ·
 | Integrante | GitHub |
 |---|---|
 | Benjamín García | [@BGarcia26](https://github.com/BGarcia26) |
-| Nicolás Lara | NicoLara28 |
+| Nicolás Lara | [@NicoLara28](https://github.com/NicoLara28) |
 
 ## Arquitectura (Controller → Service → Repository)
 
