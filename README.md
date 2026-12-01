@@ -1,7 +1,18 @@
 # RetailFlow Backend
 
 API REST en **Spring Boot 3 (Java 21)** que guarda los turnos cerrados de la app Android RetailFlow.
-La app la consume con **Retrofit**.
+La app ([BGarcia26/RetailFlow](https://github.com/BGarcia26/RetailFlow)) la consume con **Retrofit**.
+
+**En producción (Render):** `https://retailflow-api-7kxw.onrender.com/` con base de datos PostgreSQL.
+Ejemplo: [`/api/turnos`](https://retailflow-api-7kxw.onrender.com/api/turnos) ·
+[`/api/health`](https://retailflow-api-7kxw.onrender.com/api/health)
+
+## Integrantes
+
+| Integrante | GitHub |
+|---|---|
+| Benjamín García | [@BGarcia26](https://github.com/BGarcia26) |
+| _(nombre del segundo integrante)_ | _(usuario de GitHub)_ |
 
 ## Arquitectura (Controller → Service → Repository)
 
